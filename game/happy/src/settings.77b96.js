@@ -1,0 +1,1 @@
+window._CCSettings={platform:"web-mobile",groupList:["default"],collisionMatrix:[[true]],hasResourcesBundle:true,hasStartSceneBundle:false,remoteBundles:[],subpackages:["main"],launchScene:"db://assets/scence/loading.fire",orientation:"portrait",jsList:[],bundleVers:{internal:"d17e2",image:"d0603",music:"ead71",resources:"624dc",main:"db5cb"}};
